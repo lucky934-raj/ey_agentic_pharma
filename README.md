@@ -1,4 +1,4 @@
-# EY_Pharma_Agent
+# EY_Pharma_Agent(Co-developed as a team project)
 ```mermaid
 graph LR
     %% Styling
